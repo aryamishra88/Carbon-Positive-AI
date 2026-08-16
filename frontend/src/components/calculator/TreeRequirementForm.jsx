@@ -1,5 +1,6 @@
 import React, { useState, useEffect } from 'react';
 import { Trees, Sprout, HeartHandshake, HelpCircle, Info, Calculator } from 'lucide-react';
+import { apiFetch } from '../../api/config';
 
 export default function TreeRequirementForm({
   initialTarget = 6.0,
@@ -33,20 +34,11 @@ export default function TreeRequirementForm({
     };
 
     try {
-      let res;
-      try {
-        res = await fetch('/api/trees/calculate', {
-          method: 'POST',
-          headers: { 'Content-Type': 'application/json' },
-          body: JSON.stringify(payload),
-        });
-      } catch (err) {
-        res = await fetch('http://localhost:8000/api/trees/calculate', {
-          method: 'POST',
-          headers: { 'Content-Type': 'application/json' },
-          body: JSON.stringify(payload),
-        });
-      }
+      const res = await apiFetch('/api/trees/calculate', {
+        method: 'POST',
+        headers: { 'Content-Type': 'application/json' },
+        body: JSON.stringify(payload),
+      });
 
       if (!res.ok) {
         const errData = await res.json().catch(() => ({}));

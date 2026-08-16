@@ -104,6 +104,20 @@ CarbonPositiveAI/
 
 ---
 
+## 🚀 Cloud Deployment
+
+### 1. Render Blueprint (Single-Click)
+Deploy the full stack (FastAPI Backend + React Frontend + PostgreSQL with PostGIS) to [Render](https://render.com) using the included [`render.yaml`](render.yaml):
+- In Render Dashboard, click **New +** -> **Blueprint** -> Select repository `aryamishra88/Carbon-Positive-AI` -> Click **Apply**.
+
+### 2. Docker & Docker Compose
+```bash
+docker compose up -d --build
+```
+For detailed steps, see the [Deployment Guide](docs/DEPLOYMENT.md).
+
+---
+
 ## 🧭 Milestone Roadmap
 
 - [x] **Milestone 1: Project Foundation**

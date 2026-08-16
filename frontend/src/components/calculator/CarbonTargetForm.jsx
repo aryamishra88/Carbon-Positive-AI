@@ -1,5 +1,6 @@
 import React, { useState, useEffect } from 'react';
 import { Target, ShieldCheck, TrendingUp, Award, ArrowRight, Info, CheckCircle2 } from 'lucide-react';
+import { apiFetch } from '../../api/config';
 
 const TARGET_OPTIONS = [
   {
@@ -55,20 +56,11 @@ export default function CarbonTargetForm({ initialEmissions = 5.0, onTargetCalcu
     };
 
     try {
-      let res;
-      try {
-        res = await fetch('/api/carbon/target', {
-          method: 'POST',
-          headers: { 'Content-Type': 'application/json' },
-          body: JSON.stringify(payload),
-        });
-      } catch (err) {
-        res = await fetch('http://localhost:8000/api/carbon/target', {
-          method: 'POST',
-          headers: { 'Content-Type': 'application/json' },
-          body: JSON.stringify(payload),
-        });
-      }
+      const res = await apiFetch('/api/carbon/target', {
+        method: 'POST',
+        headers: { 'Content-Type': 'application/json' },
+        body: JSON.stringify(payload),
+      });
 
       if (!res.ok) {
         const errData = await res.json().catch(() => ({}));

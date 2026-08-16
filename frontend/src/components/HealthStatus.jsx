@@ -1,5 +1,6 @@
 import React, { useState, useEffect } from 'react';
 import { CheckCircle2, AlertCircle, RefreshCw, Server, Database } from 'lucide-react';
+import { apiFetch } from '../api/config';
 
 export default function HealthStatus() {
   const [healthData, setHealthData] = useState(null);
@@ -15,13 +16,7 @@ export default function HealthStatus() {
     const startTime = performance.now();
     try {
       // 1. Check API Health
-      let res;
-      try {
-        res = await fetch('/api/health');
-      } catch (err) {
-        res = await fetch('http://localhost:8000/api/health');
-      }
-
+      const res = await apiFetch('/api/health');
       const elapsed = Math.round(performance.now() - startTime);
 
       if (res.ok) {
@@ -33,12 +28,7 @@ export default function HealthStatus() {
 
         // 2. Check Database & PostGIS Health
         try {
-          let dbRes;
-          try {
-            dbRes = await fetch('/api/health/db');
-          } catch (e) {
-            dbRes = await fetch('http://localhost:8000/api/health/db');
-          }
+          const dbRes = await apiFetch('/api/health/db');
           if (dbRes.ok) {
             const dbJson = await dbRes.json();
             setDbData(dbJson);

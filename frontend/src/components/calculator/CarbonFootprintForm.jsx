@@ -1,4 +1,5 @@
 import React, { useState } from 'react';
+import { apiFetch } from '../../api/config';
 import {
   Zap,
   Flame,
@@ -87,20 +88,11 @@ export default function CarbonFootprintForm({ onCalculated, footprintResult }) {
     setError(null);
 
     try {
-      let res;
-      try {
-        res = await fetch('/api/carbon/calculate', {
-          method: 'POST',
-          headers: { 'Content-Type': 'application/json' },
-          body: JSON.stringify(formData),
-        });
-      } catch (err) {
-        res = await fetch('http://localhost:8000/api/carbon/calculate', {
-          method: 'POST',
-          headers: { 'Content-Type': 'application/json' },
-          body: JSON.stringify(formData),
-        });
-      }
+      const res = await apiFetch('/api/carbon/calculate', {
+        method: 'POST',
+        headers: { 'Content-Type': 'application/json' },
+        body: JSON.stringify(formData),
+      });
 
       if (!res.ok) {
         const errData = await res.json().catch(() => ({}));

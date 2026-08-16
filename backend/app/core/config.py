@@ -18,9 +18,10 @@ class Settings(BaseSettings):
         "http://localhost:3000",
         "http://127.0.0.1:3000",
         "http://localhost:8000",
+        "https://*.onrender.com",
     ]
 
-    # Database configuration (PostgreSQL 18 + PostGIS 3.6)
+    # Database configuration (PostgreSQL 15+ + PostGIS 3.x)
     POSTGRES_SERVER: str = os.getenv("POSTGRES_SERVER", "localhost")
     POSTGRES_PORT: str = os.getenv("POSTGRES_PORT", "5432")
     POSTGRES_USER: str = os.getenv("POSTGRES_USER", "postgres")
@@ -29,11 +30,24 @@ class Settings(BaseSettings):
     DATABASE_URL: str | None = os.getenv("DATABASE_URL", None)
 
     @property
+    def cors_origins(self) -> List[str]:
+        """Parse ALLOWED_ORIGINS from environment or defaults."""
+        raw = os.getenv("ALLOWED_ORIGINS", "")
+        if raw:
+            if raw.strip() == "*":
+                return ["*"]
+            return [origin.strip() for origin in raw.split(",") if origin.strip()]
+        return self.ALLOWED_ORIGINS
+
+    @property
     def SQLALCHEMY_DATABASE_URI(self) -> str:
         """Returns the PostgreSQL connection URI with psycopg driver."""
         if self.DATABASE_URL:
             url = self.DATABASE_URL
-            if url.startswith("postgresql://") and not url.startswith("postgresql+psycopg://"):
+            # Handle Render/Heroku postgres:// schema prefix
+            if url.startswith("postgres://"):
+                url = url.replace("postgres://", "postgresql+psycopg://", 1)
+            elif url.startswith("postgresql://") and not url.startswith("postgresql+psycopg://"):
                 url = url.replace("postgresql://", "postgresql+psycopg://", 1)
             return url
         return (

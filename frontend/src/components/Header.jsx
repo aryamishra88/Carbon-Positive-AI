@@ -1,7 +1,11 @@
 import React from 'react';
 import { Layers, Activity, Calculator, Map, Compass } from 'lucide-react';
+import { getApiUrl } from '../api/config';
 
 export default function Header() {
+  const docsUrl = getApiUrl('/docs');
+  const healthUrl = getApiUrl('/api/health');
+
   return (
     <header className="navbar">
       <div className="container nav-container">
@@ -23,7 +27,7 @@ export default function Header() {
             Roadmap
           </a>
           <a
-            href="http://localhost:8000/docs"
+            href={docsUrl.startsWith('http') ? docsUrl : `http://localhost:8000/docs`}
             target="_blank"
             rel="noopener noreferrer"
             className="nav-link"
@@ -31,7 +35,7 @@ export default function Header() {
             FastAPI Swagger
           </a>
           <a
-            href="http://localhost:8000/api/health"
+            href={healthUrl.startsWith('http') ? healthUrl : `http://localhost:8000/api/health`}
             target="_blank"
             rel="noopener noreferrer"
             className="btn btn-secondary"
