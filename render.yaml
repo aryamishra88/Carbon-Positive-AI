@@ -4,7 +4,7 @@
 databases:
   - name: carbonpositive-db
     databaseName: carbonpositive
-    user: postgres
+    user: carbonuser
     plan: free
     region: oregon
     ipAllowList: []
@@ -34,7 +34,6 @@ services:
   - type: web
     name: carbonpositive-frontend
     runtime: static
-    region: oregon
     plan: free
     rootDir: frontend
     buildCommand: npm install && npm run build
