@@ -1,0 +1,434 @@
+{
+  "type": "FeatureCollection",
+  "metadata": {
+    "dataset": "CarbonPositive AI Sample Administrative Districts",
+    "version": "0.2.0-prototype",
+    "scope": "Development prototype sample of 15 representative districts across diverse agro-climatic zones in India.",
+    "spatial_reference": "EPSG:4326"
+  },
+  "features": [
+    {
+      "type": "Feature",
+      "id": "KA_BLR",
+      "properties": {
+        "id": "KA_BLR",
+        "name": "Bengaluru Urban",
+        "state_id": "KA",
+        "state_name": "Karnataka",
+        "headquarters": "Bengaluru",
+        "area_sq_km": 2196,
+        "agro_climatic_zone": "Southern Dry Zone (Deccan Plateau)",
+        "elevation_m": 920,
+        "dominant_soil": "Red sandy loam, clayey",
+        "centroid": { "lat": 12.9716, "lon": 77.5946 }
+      },
+      "geometry": {
+        "type": "Polygon",
+        "coordinates": [
+          [
+            [77.45, 12.80],
+            [77.78, 12.80],
+            [77.82, 13.15],
+            [77.50, 13.18],
+            [77.40, 13.00],
+            [77.45, 12.80]
+          ]
+        ]
+      }
+    },
+    {
+      "type": "Feature",
+      "id": "KA_MYS",
+      "properties": {
+        "id": "KA_MYS",
+        "name": "Mysuru",
+        "state_id": "KA",
+        "state_name": "Karnataka",
+        "headquarters": "Mysuru",
+        "area_sq_km": 6852,
+        "agro_climatic_zone": "Southern Transition Zone (Cauvery Basin)",
+        "elevation_m": 763,
+        "dominant_soil": "Red loamy and mixed red-black soil",
+        "centroid": { "lat": 12.2958, "lon": 76.6394 }
+      },
+      "geometry": {
+        "type": "Polygon",
+        "coordinates": [
+          [
+            [75.95, 12.00],
+            [76.95, 11.75],
+            [77.10, 12.45],
+            [76.35, 12.65],
+            [75.95, 12.00]
+          ]
+        ]
+      }
+    },
+    {
+      "type": "Feature",
+      "id": "KA_UKN",
+      "properties": {
+        "id": "KA_UKN",
+        "name": "Uttara Kannada",
+        "state_id": "KA",
+        "state_name": "Karnataka",
+        "headquarters": "Karwar",
+        "area_sq_km": 10291,
+        "agro_climatic_zone": "Coastal & Hilly Western Ghats Zone",
+        "elevation_m": 500,
+        "dominant_soil": "Laterite and forest coastal alluvium",
+        "centroid": { "lat": 14.7954, "lon": 74.6869 }
+      },
+      "geometry": {
+        "type": "Polygon",
+        "coordinates": [
+          [
+            [74.10, 14.00],
+            [74.85, 13.90],
+            [75.10, 15.30],
+            [74.30, 15.35],
+            [74.10, 14.75],
+            [74.10, 14.00]
+          ]
+        ]
+      }
+    },
+    {
+      "type": "Feature",
+      "id": "MH_PUN",
+      "properties": {
+        "id": "MH_PUN",
+        "name": "Pune",
+        "state_id": "MH",
+        "state_name": "Maharashtra",
+        "headquarters": "Pune",
+        "area_sq_km": 15643,
+        "agro_climatic_zone": "Western Maharashtra Scarcity & Ghat Zone",
+        "elevation_m": 560,
+        "dominant_soil": "Medium to deep black clayey soils (Vertisols)",
+        "centroid": { "lat": 18.5204, "lon": 73.8567 }
+      },
+      "geometry": {
+        "type": "Polygon",
+        "coordinates": [
+          [
+            [73.35, 18.05],
+            [74.85, 18.00],
+            [75.15, 18.85],
+            [74.20, 19.30],
+            [73.40, 19.00],
+            [73.35, 18.05]
+          ]
+        ]
+      }
+    },
+    {
+      "type": "Feature",
+      "id": "MH_NGP",
+      "properties": {
+        "id": "MH_NGP",
+        "name": "Nagpur",
+        "state_id": "MH",
+        "state_name": "Maharashtra",
+        "headquarters": "Nagpur",
+        "area_sq_km": 9892,
+        "agro_climatic_zone": "Eastern Vidarbha Dry-Subhumid Zone",
+        "elevation_m": 310,
+        "dominant_soil": "Black cotton soil and brownish clay loam",
+        "centroid": { "lat": 21.1458, "lon": 79.0882 }
+      },
+      "geometry": {
+        "type": "Polygon",
+        "coordinates": [
+          [
+            [78.45, 20.60],
+            [79.60, 20.65],
+            [79.75, 21.65],
+            [78.60, 21.60],
+            [78.45, 20.60]
+          ]
+        ]
+      }
+    },
+    {
+      "type": "Feature",
+      "id": "MH_RTN",
+      "properties": {
+        "id": "MH_RTN",
+        "name": "Ratnagiri",
+        "state_id": "MH",
+        "state_name": "Maharashtra",
+        "headquarters": "Ratnagiri",
+        "area_sq_km": 8208,
+        "agro_climatic_zone": "South Konkan Coastal High Rainfall Zone",
+        "elevation_m": 120,
+        "dominant_soil": "Coastal lateritic and alluvial soil",
+        "centroid": { "lat": 16.9902, "lon": 73.3120 }
+      },
+      "geometry": {
+        "type": "Polygon",
+        "coordinates": [
+          [
+            [73.10, 16.50],
+            [73.80, 16.55],
+            [73.90, 18.00],
+            [73.05, 17.95],
+            [73.10, 16.50]
+          ]
+        ]
+      }
+    },
+    {
+      "type": "Feature",
+      "id": "RJ_JPR",
+      "properties": {
+        "id": "RJ_JPR",
+        "name": "Jaipur",
+        "state_id": "RJ",
+        "state_name": "Rajasthan",
+        "headquarters": "Jaipur",
+        "area_sq_km": 11143,
+        "agro_climatic_zone": "Semi-Arid Eastern Plain Zone",
+        "elevation_m": 431,
+        "dominant_soil": "Alluvial, sandy loam, and calcic soils",
+        "centroid": { "lat": 26.9124, "lon": 75.7873 }
+      },
+      "geometry": {
+        "type": "Polygon",
+        "coordinates": [
+          [
+            [74.95, 26.50],
+            [76.35, 26.45],
+            [76.45, 27.60],
+            [75.10, 27.50],
+            [74.95, 26.50]
+          ]
+        ]
+      }
+    },
+    {
+      "type": "Feature",
+      "id": "RJ_JDH",
+      "properties": {
+        "id": "RJ_JDH",
+        "name": "Jodhpur",
+        "state_id": "RJ",
+        "state_name": "Rajasthan",
+        "headquarters": "Jodhpur",
+        "area_sq_km": 22850,
+        "agro_climatic_zone": "Arid Western Plain (Thar Ecoregion)",
+        "elevation_m": 231,
+        "dominant_soil": "Desert soils, coarse sand, and lithic arenosols",
+        "centroid": { "lat": 26.2389, "lon": 73.0243 }
+      },
+      "geometry": {
+        "type": "Polygon",
+        "coordinates": [
+          [
+            [71.85, 25.80],
+            [73.80, 25.75],
+            [73.95, 27.50],
+            [72.10, 27.45],
+            [71.85, 25.80]
+          ]
+        ]
+      }
+    },
+    {
+      "type": "Feature",
+      "id": "RJ_UDP",
+      "properties": {
+        "id": "RJ_UDP",
+        "name": "Udaipur",
+        "state_id": "RJ",
+        "state_name": "Rajasthan",
+        "headquarters": "Udaipur",
+        "area_sq_km": 11724,
+        "agro_climatic_zone": "Sub-Humid Southern Plains & Aravalli Hills",
+        "elevation_m": 598,
+        "dominant_soil": "Red loam, shallow lithosols, and gravelly clay",
+        "centroid": { "lat": 24.5854, "lon": 73.7125 }
+      },
+      "geometry": {
+        "type": "Polygon",
+        "coordinates": [
+          [
+            [73.10, 23.80],
+            [74.30, 23.85],
+            [74.25, 25.10],
+            [73.15, 25.05],
+            [73.10, 23.80]
+          ]
+        ]
+      }
+    },
+    {
+      "type": "Feature",
+      "id": "KL_WYD",
+      "properties": {
+        "id": "KL_WYD",
+        "name": "Wayanad",
+        "state_id": "KL",
+        "state_name": "Kerala",
+        "headquarters": "Kalpetta",
+        "area_sq_km": 2131,
+        "agro_climatic_zone": "High Altitude Nilgiri/Ghat Montane Zone",
+        "elevation_m": 850,
+        "dominant_soil": "Forest loam, humic laterite, and organic soils",
+        "centroid": { "lat": 11.6854, "lon": 76.1320 }
+      },
+      "geometry": {
+        "type": "Polygon",
+        "coordinates": [
+          [
+            [75.80, 11.50],
+            [76.45, 11.50],
+            [76.40, 11.95],
+            [75.85, 11.95],
+            [75.80, 11.50]
+          ]
+        ]
+      }
+    },
+    {
+      "type": "Feature",
+      "id": "KL_IDK",
+      "properties": {
+        "id": "KL_IDK",
+        "name": "Idukki",
+        "state_id": "KL",
+        "state_name": "Kerala",
+        "headquarters": "Painavu",
+        "area_sq_km": 4358,
+        "agro_climatic_zone": "Cardamom Hills High Range Agro-Zone",
+        "elevation_m": 1200,
+        "dominant_soil": "Deep red clay loam and forest soils",
+        "centroid": { "lat": 9.8497, "lon": 76.9806 }
+      },
+      "geometry": {
+        "type": "Polygon",
+        "coordinates": [
+          [
+            [76.65, 9.40],
+            [77.35, 9.45],
+            [77.30, 10.30],
+            [76.70, 10.25],
+            [76.65, 9.40]
+          ]
+        ]
+      }
+    },
+    {
+      "type": "Feature",
+      "id": "KL_EKM",
+      "properties": {
+        "id": "KL_EKM",
+        "name": "Ernakulam",
+        "state_id": "KL",
+        "state_name": "Kerala",
+        "headquarters": "Kakkanad (Kochi)",
+        "area_sq_km": 3068,
+        "agro_climatic_zone": "Central Coastal Alluvial Plain",
+        "elevation_m": 10,
+        "dominant_soil": "Hydromorphic, coastal alluvium and acid soils",
+        "centroid": { "lat": 10.0159, "lon": 76.3419 }
+      },
+      "geometry": {
+        "type": "Polygon",
+        "coordinates": [
+          [
+            [76.15, 9.75],
+            [76.85, 9.80],
+            [76.80, 10.30],
+            [76.10, 10.25],
+            [76.15, 9.75]
+          ]
+        ]
+      }
+    },
+    {
+      "type": "Feature",
+      "id": "UK_DDN",
+      "properties": {
+        "id": "UK_DDN",
+        "name": "Dehradun",
+        "state_id": "UK",
+        "state_name": "Uttarakhand",
+        "headquarters": "Dehradun",
+        "area_sq_km": 3088,
+        "agro_climatic_zone": "Doon Valley & Shiwalik Sub-Himalayan Zone",
+        "elevation_m": 640,
+        "dominant_soil": "Tarai-Bhabhar gravelly sandy loam",
+        "centroid": { "lat": 30.3165, "lon": 78.0322 }
+      },
+      "geometry": {
+        "type": "Polygon",
+        "coordinates": [
+          [
+            [77.65, 29.95],
+            [78.35, 30.00],
+            [78.25, 30.80],
+            [77.70, 30.75],
+            [77.65, 29.95]
+          ]
+        ]
+      }
+    },
+    {
+      "type": "Feature",
+      "id": "UK_NTL",
+      "properties": {
+        "id": "UK_NTL",
+        "name": "Nainital",
+        "state_id": "UK",
+        "state_name": "Uttarakhand",
+        "headquarters": "Nainital",
+        "area_sq_km": 4251,
+        "agro_climatic_zone": "Kumaon Mid-Himalayan Coniferous Zone",
+        "elevation_m": 2084,
+        "dominant_soil": "Brown forest soils and mountain clay",
+        "centroid": { "lat": 29.3919, "lon": 79.4542 }
+      },
+      "geometry": {
+        "type": "Polygon",
+        "coordinates": [
+          [
+            [78.95, 28.95],
+            [79.85, 29.00],
+            [79.80, 29.70],
+            [79.05, 29.65],
+            [78.95, 28.95]
+          ]
+        ]
+      }
+    },
+    {
+      "type": "Feature",
+      "id": "UK_CHM",
+      "properties": {
+        "id": "UK_CHM",
+        "name": "Chamoli",
+        "state_id": "UK",
+        "state_name": "Uttarakhand",
+        "headquarters": "Gopeshwar",
+        "area_sq_km": 8030,
+        "agro_climatic_zone": "High Himalayan Glacial & Alpine Ecozone",
+        "elevation_m": 1550,
+        "dominant_soil": "Glacial till, alpine meadow soils, lithosols",
+        "centroid": { "lat": 30.4227, "lon": 79.3242 }
+      },
+      "geometry": {
+        "type": "Polygon",
+        "coordinates": [
+          [
+            [79.05, 30.00],
+            [80.10, 30.05],
+            [80.05, 31.05],
+            [79.15, 31.00],
+            [79.05, 30.00]
+          ]
+        ]
+      }
+    }
+  ]
+}

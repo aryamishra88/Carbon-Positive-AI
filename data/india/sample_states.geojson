@@ -1,0 +1,172 @@
+{
+  "type": "FeatureCollection",
+  "metadata": {
+    "dataset": "CarbonPositive AI Sample Administrative States",
+    "version": "0.2.0-prototype",
+    "scope": "Development prototype sample for representative agro-climatic zones across India. Not official statutory national survey data.",
+    "spatial_reference": "EPSG:4326"
+  },
+  "features": [
+    {
+      "type": "Feature",
+      "id": "KA",
+      "properties": {
+        "id": "KA",
+        "name": "Karnataka",
+        "code": "KA",
+        "capital": "Bengaluru",
+        "region_zone": "South India / Deccan & Western Ghats",
+        "area_sq_km": 191791,
+        "centroid": { "lat": 15.3173, "lon": 75.7139 }
+      },
+      "geometry": {
+        "type": "Polygon",
+        "coordinates": [
+          [
+            [74.05, 14.85],
+            [74.15, 15.65],
+            [74.85, 15.95],
+            [75.85, 17.50],
+            [77.05, 17.85],
+            [77.60, 16.50],
+            [77.40, 15.30],
+            [78.35, 13.80],
+            [77.85, 12.75],
+            [76.85, 11.60],
+            [75.75, 12.00],
+            [74.90, 12.80],
+            [74.30, 14.20],
+            [74.05, 14.85]
+          ]
+        ]
+      }
+    },
+    {
+      "type": "Feature",
+      "id": "MH",
+      "properties": {
+        "id": "MH",
+        "name": "Maharashtra",
+        "code": "MH",
+        "capital": "Mumbai",
+        "region_zone": "Western India / Deccan Plateau",
+        "area_sq_km": 307713,
+        "centroid": { "lat": 19.7515, "lon": 75.7139 }
+      },
+      "geometry": {
+        "type": "Polygon",
+        "coordinates": [
+          [
+            [72.65, 19.95],
+            [73.15, 21.40],
+            [74.85, 21.60],
+            [76.85, 21.30],
+            [79.20, 21.75],
+            [80.35, 21.30],
+            [80.90, 19.50],
+            [79.90, 18.80],
+            [77.80, 18.15],
+            [75.80, 17.50],
+            [74.15, 15.65],
+            [73.30, 15.80],
+            [72.80, 18.90],
+            [72.65, 19.95]
+          ]
+        ]
+      }
+    },
+    {
+      "type": "Feature",
+      "id": "RJ",
+      "properties": {
+        "id": "RJ",
+        "name": "Rajasthan",
+        "code": "RJ",
+        "capital": "Jaipur",
+        "region_zone": "North-Western India / Arid & Semi-Arid",
+        "area_sq_km": 342239,
+        "centroid": { "lat": 27.0238, "lon": 74.2179 }
+      },
+      "geometry": {
+        "type": "Polygon",
+        "coordinates": [
+          [
+            [70.15, 27.80],
+            [71.50, 29.95],
+            [73.85, 30.20],
+            [75.50, 28.60],
+            [77.20, 27.80],
+            [77.80, 26.80],
+            [76.80, 24.50],
+            [75.50, 24.00],
+            [74.20, 23.20],
+            [72.80, 24.50],
+            [71.05, 25.40],
+            [69.60, 26.50],
+            [70.15, 27.80]
+          ]
+        ]
+      }
+    },
+    {
+      "type": "Feature",
+      "id": "KL",
+      "properties": {
+        "id": "KL",
+        "name": "Kerala",
+        "code": "KL",
+        "capital": "Thiruvananthapuram",
+        "region_zone": "South-Western India / Coastal & Western Ghats",
+        "area_sq_km": 38863,
+        "centroid": { "lat": 10.8505, "lon": 76.2711 }
+      },
+      "geometry": {
+        "type": "Polygon",
+        "coordinates": [
+          [
+            [74.90, 12.80],
+            [75.75, 12.00],
+            [76.30, 11.60],
+            [76.85, 10.50],
+            [77.25, 9.60],
+            [77.55, 8.50],
+            [76.95, 8.30],
+            [76.30, 9.40],
+            [75.80, 10.80],
+            [75.10, 12.20],
+            [74.90, 12.80]
+          ]
+        ]
+      }
+    },
+    {
+      "type": "Feature",
+      "id": "UK",
+      "properties": {
+        "id": "UK",
+        "name": "Uttarakhand",
+        "code": "UK",
+        "capital": "Dehradun",
+        "region_zone": "Northern India / Western Himalayan Region",
+        "area_sq_km": 53483,
+        "centroid": { "lat": 30.0668, "lon": 79.0193 }
+      },
+      "geometry": {
+        "type": "Polygon",
+        "coordinates": [
+          [
+            [77.70, 30.35],
+            [78.10, 31.40],
+            [79.20, 31.45],
+            [80.50, 30.80],
+            [81.05, 30.15],
+            [80.20, 28.80],
+            [79.20, 29.00],
+            [78.10, 29.70],
+            [77.70, 30.35]
+          ]
+        ]
+      }
+    }
+  ]
+}

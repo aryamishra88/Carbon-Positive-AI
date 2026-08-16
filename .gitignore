@@ -1,0 +1,65 @@
+# Python
+__pycache__/
+*.py[cod]
+*$py.class
+*.so
+.Python
+env/
+venv/
+.venv/
+ENV/
+build/
+develop-eggs/
+dist/
+downloads/
+eggs/
+.eggs/
+lib/
+lib64/
+parts/
+sdist/
+var/
+wheels/
+*.egg-info/
+.installed.cfg
+*.egg
+
+# Node / Frontend
+node_modules/
+dist/
+dist-ssr/
+*.local
+.eslintcache
+
+# Environment variables
+.env
+.env.*
+!.env.example
+
+# Large Data & GeoTIFF / Shapefile / Satellite Caches
+data/satellite/*.tif
+data/satellite/*.tiff
+data/satellite/*.nc
+data/satellite/*.zip
+*.h5
+*.hdf5
+*.geotiff
+*.parquet
+
+# ML Checkpoints and Large Weights
+ml/models/*.pkl
+ml/models/*.onnx
+ml/models/*.pt
+ml/models/*.pth
+ml/models/*.joblib
+
+# Jupyter Notebook Checkpoints
+.ipynb_checkpoints/
+
+# IDE & OS
+.vscode/
+.idea/
+*.swp
+*.swo
+.DS_Store
+Thumbs.db
